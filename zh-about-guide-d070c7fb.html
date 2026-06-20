@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于爱游戏 · 轻量导航介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9fafc;
+            color: #1d2a3a;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans SC', Roboto, sans-serif;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* 顶部导航 */
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 0 18px;
+            border-bottom: 1px solid #e7ecf2;
+            flex-wrap: wrap;
+        }
+
+        .nav-brand {
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            color: #1d2a3a;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #4a5a6d;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 450;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #1d2a3a;
+        }
+
+        /* hero 区域 */
+        .hero {
+            padding: 64px 0 48px;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.3px;
+            line-height: 1.3;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: #2d3d4f;
+            max-width: 600px;
+            margin-bottom: 12px;
+        }
+
+        .hero .intro-highlight {
+            color: #1d2a3a;
+            font-weight: 500;
+        }
+
+        /* 场景模块（三个卡片） */
+        .scene-section {
+            margin: 40px 0 20px;
+        }
+
+        .scene-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+        }
+
+        @media (max-width: 520px) {
+            .scene-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .scene-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 28px 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02), 0 1px 2px rgba(0,0,0,0.03);
+            transition: box-shadow 0.25s, transform 0.2s;
+            border: 1px solid #eef2f7;
+        }
+
+        .scene-card:hover {
+            box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+            transform: translateY(-3px);
+        }
+
+        .scene-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #1d2a3a;
+        }
+
+        .scene-card p {
+            font-size: 0.95rem;
+            color: #3d4d5e;
+            margin-bottom: 6px;
+        }
+
+        .scene-card .tag {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.8rem;
+            color: #6a7d92;
+            background: #f0f3f8;
+            padding: 4px 12px;
+            border-radius: 30px;
+        }
+
+        /* 常见说明 (FAQ 摘要) */
+        .faq-summary {
+            margin: 48px 0 32px;
+            padding: 28px 0;
+            border-top: 1px solid #e7ecf2;
+        }
+
+        .faq-summary h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            letter-spacing: -0.2px;
+        }
+
+        .faq-item {
+            margin-bottom: 22px;
+        }
+
+        .faq-item .q {
+            font-weight: 550;
+            font-size: 1rem;
+            color: #1d2a3a;
+            margin-bottom: 4px;
+        }
+
+        .faq-item .a {
+            color: #3d4d5e;
+            font-size: 0.95rem;
+            padding-left: 0;
+        }
+
+        .faq-item .a a {
+            color: #1d2a3a;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+            font-weight: 500;
+        }
+
+        .faq-item .a a:hover {
+            text-decoration-thickness: 2px;
+        }
+
+        /* 尾部 */
+        .footer {
+            padding: 32px 0 48px;
+            border-top: 1px solid #e7ecf2;
+            font-size: 0.85rem;
+            color: #6a7d92;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #1d2a3a;
+            text-decoration: none;
+            font-weight: 450;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <!-- 导航栏 -->
+    <nav class="nav">
+        <span class="nav-brand">· 爱游戏</span>
+        <div class="nav-links">
+            <a href="#intro">介绍</a>
+            <a href="#scenes">场景</a>
+            <a href="#faq">说明</a>
+        </div>
+    </nav>
+
+    <!-- hero / 介绍 -->
+    <div class="hero" id="intro">
+        <h1>关于「爱游戏」</h1>
+        <p>
+            当谈论游戏时，我们在谈论什么？可能是某个傍晚的联机时刻，也可能是独自沉浸的叙事体验。<span class="intro-highlight">爱游戏</span>并不指向某个固定的产品，而是围绕游戏文化、日常乐趣与分享精神而展开的一片小天地。
+        </p>
+        <p>
+            这里没有夸张的口号，只有对游戏本身的朴素兴趣。无论你热衷角色扮演、策略解谜，还是只想轻松地了解不同玩法，都能在<a href="https://zh-about-aiyouxi.com" style="color:#1d2a3a; text-decoration: underline; text-underline-offset: 3px; font-weight:500;">爱游戏</a>找到一些值得停留的内容。
+        </p>
+    </div>
+
+    <!-- 三个场景模块 -->
+    <div class="scene-section" id="scenes">
+        <div class="scene-grid">
+            <div class="scene-card">
+                <h3>独自探索 · 沉浸时刻</h3>
+                <p>安静地享受一部叙事作品，或是在开放世界里漫无目的地行走。游戏可以是私人的、缓慢的。</p>
+                <span class="tag">单人 · 叙事</span>
+            </div>
+            <div class="scene-card">
+                <h3>三两好友 · 联机欢笑</h3>
+                <p>合作解谜、休闲派对，甚至是一起建造。游戏也是社交的润滑剂，输赢往往不如笑声重要。</p>
+                <span class="tag">联机 · 合作</span>
+            </div>
+            <div class="scene-card" style="grid-column: 1 / -1; max-width: 100%;">
+                <h3>日常补给 · 轻量趣味</h3>
+                <p>通勤间隙、等待时刻，一局猜词、一道谜题或一款放置类小游戏。爱游戏，也爱生活里的缝隙。</p>
+                <span class="tag">休闲 · 日常</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 常见说明 (FAQ 摘要) -->
+    <div class="faq-summary" id="faq">
+        <h2>常见说明</h2>
+
+        <div class="faq-item">
+            <div class="q">爱游戏是一个平台吗？</div>
+            <div class="a">不完全是。你可以把它理解为一个围绕游戏话题的内容站点，由同好共同维护。如果想了解最新动向，可以浏览 <a href="https://zh-about-aiyouxi.com">爱游戏</a> 上的文章与讨论。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="q">这里适合什么样的读者？</div>
+            <div class="a">任何对游戏有兴趣的人——无论是资深玩家，还是偶尔玩玩、想找点推荐的新朋友，都能找到适合自己的内容。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="q">内容更新频率如何？</div>
+            <div class="a">不定期更新，但每篇都经过仔细打磨。比起数量，更在意内容的可读性与真诚度。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="q">怎么参与交流？</div>
+            <div class="a">你可以通过 <a href="https://zh-about-aiyouxi.com">爱游戏</a> 上的联系方式找到我们，也欢迎在相关话题下留言分享你的感受。</div>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer">
+        <span>由一群普通玩家维护 · 关于 <a href="https://zh-about-aiyouxi.com">爱游戏</a> 的更多内容</span>
+    </div>
+</div>
+</body>
+</html>
